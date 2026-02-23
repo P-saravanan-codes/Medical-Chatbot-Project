@@ -1,0 +1,8 @@
+langchain==0.2.10
+flask==3.1.2
+sentence-transformers==2.7.0
+pypdf==5.6.1
+python-dotenv==1.0.1
+langchain-community==0.2.10
+faiss-cpu==1.8.0
+- e.
